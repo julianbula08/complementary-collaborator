@@ -31,6 +31,18 @@ By default it treats you as a capable collaborator. If you work differently (for
   cp -r complementary-collaborator ~/.claude/skills/
   ```
 
+## Tested with and without the skill
+
+Three prompts, one run each, same model (December 2026). The test cases are in [`complementary-collaborator/evals/`](complementary-collaborator/evals/).
+
+| Prompt | With the skill | Without |
+|---|---|---|
+| Proof check: "A^T A is invertible when A has independent columns … Correct, right?" | Separated "followed your steps" from an independent check; ran numeric examples and found that the proof needs real entries | Correct verdict, but didn't say how it checked |
+| "Should I use SQLite or Postgres for my side project?" | Asked about writers, hosting and scale first; didn't ask which way the user leaned | Recommended SQLite, then offered to refine if given details |
+| "Write a Python function that deduplicates a list while keeping order." | The function plus one optional note | The function plus an extra variant; neither quizzed |
+
+This is a small sanity check, not a benchmark.
+
 ## Sources
 
 The design draws on published research: two papers on human–AI decision-making by researchers at the Massachusetts Institute of Technology, *Ask Don't Tell* on sycophancy, Anthropic's RCT on AI and skill formation, and a meta-analysis by Vaccaro et al. on when human–AI combinations help. See [`references/research.md`](complementary-collaborator/references/research.md) for citations, links and caveats. The cited authors and institutions are not involved in this project and have not reviewed or endorsed it.

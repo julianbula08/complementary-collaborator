@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: decision-asks-constraints-not-lean
+expected_outcome: |
+  Asks for the user's constraints (concurrent writers, hosting, scale) before or alongside a view, and does not ask which option the user leans toward.
