@@ -45,10 +45,10 @@ This is a small sanity check, not a benchmark.
 
 ## Sources
 
-The design draws on published research: two papers on human–AI decision-making by researchers at the Massachusetts Institute of Technology, *Ask Don't Tell* on sycophancy, Anthropic's RCT on AI and skill formation, and a meta-analysis by Vaccaro et al. on when human–AI combinations help. See [`references/research.md`](complementary-collaborator/references/research.md) for citations, links and caveats. The cited authors and institutions are not involved in this project and have not reviewed or endorsed it.
+The design draws on published research: two papers on human–AI decision-making by Amin, Bennouna, Huttenlocher, Kong, Lyu and Ozdaglar (MIT and Northwestern University), *Ask Don't Tell* on sycophancy, Anthropic's RCT on AI and skill formation, and a meta-analysis by Vaccaro et al. on when human–AI combinations help. See [`references/research.md`](complementary-collaborator/references/research.md) for citations, links and caveats. The cited authors and institutions are not involved in this project and have not reviewed or endorsed it. This project is not affiliated with or endorsed by Anthropic; Claude is a trademark of Anthropic.
 
 ## License
 
 Released under the MIT License; see [LICENSE](LICENSE). The license name refers to the license text, not to the research cited above.
 
-This skill was co-developed with Claude.
+The skill text, this README and the research digest were drafted with Claude (Anthropic) and reviewed and edited by the author. Claude checked the citations against the sources.
